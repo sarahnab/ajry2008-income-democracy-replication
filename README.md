@@ -1,0 +1,1 @@
+# ajry2008-income-democracy-replication
